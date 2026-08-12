@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Catalogue — COPLATEC</title>
+<meta name="description" content="Recherchez et filtrez les équipements bancaires, de sécurité, informatiques et réseau du catalogue COPLATEC.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<nav class="nav" id="nav" data-over-hero="true">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-logo-chip"><img class="brand-logo" src="assets/img/logo-nav.jpg" alt="COPLATEC SARL"></span></a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Accueil</a></li>
+      <li><a href="a-propos.html" class="nav-link">À propos</a></li>
+      <li><a href="solutions/index.html" class="nav-link">Solutions</a><div class="nav-dropdown"><div class="nav-dropdown-inner"><a href="solutions/bancaires.html">Équipements bancaires</a><a href="solutions/securite-bancaire.html">Matériel bancaire</a><a href="solutions/videosurveillance.html">Vidéosurveillance et contrôle d'accès</a><a href="solutions/informatique.html">Infrastructures informatiques</a><a href="solutions/reseaux.html">Réseaux et câblage</a><a href="solutions/maintenance-sav.html">Maintenance et SAV</a></div></div></li>
+      <li><a href="catalogue.html" class="nav-link active">Catalogue</a></li>
+      <li><a href="services.html" class="nav-link">Services</a></li>
+      <li><a href="secteurs.html" class="nav-link">Secteurs</a></li>
+      <li><a href="actualites.html" class="nav-link">Actualités</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="contact.html#devis" class="btn btn-primary nav-cta">Demander un devis</a>
+      <button class="burger" id="burgerBtn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="index.html" class="top-link">Accueil</a>
+  <a href="a-propos.html" class="top-link">À propos</a>
+  <a href="solutions/index.html" class="top-link">Solutions</a>
+  <div class="mobile-submenu"><a href="solutions/bancaires.html">Équipements bancaires</a><a href="solutions/securite-bancaire.html">Matériel bancaire</a><a href="solutions/videosurveillance.html">Vidéosurveillance et contrôle d'accès</a><a href="solutions/informatique.html">Infrastructures informatiques</a><a href="solutions/reseaux.html">Réseaux et câblage</a><a href="solutions/maintenance-sav.html">Maintenance et SAV</a></div>
+  <a href="catalogue.html" class="top-link">Catalogue</a>
+  <a href="services.html" class="top-link">Services</a>
+  <a href="secteurs.html" class="top-link">Secteurs</a>
+  <a href="actualites.html" class="top-link">Actualités</a>
+  <a href="contact.html" class="top-link">Contact</a>
+  <a href="contact.html#devis" class="btn btn-primary">Demander un devis</a>
+</div>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Accueil</a><span>/</span><span>Catalogue</span></div>
+    <div class="page-hero-grid">
+      <div>
+        <div class="eyebrow on-dark" data-reveal>CATALOGUE</div>
+        <h1 data-reveal data-reveal-delay="1">Notre catalogue d'équipements.</h1>
+        <p class="section-lede" data-reveal data-reveal-delay="2">Recherchez et filtrez nos équipements par famille de solutions. Le catalogue complet reste disponible au format PDF.</p>
+        <div class="hero-actions" data-reveal data-reveal-delay="3" style="margin-top:32px;">
+          <a href="assets/CATALOGUE-COPLATEC.pdf" class="btn btn-white" target="_blank" rel="noopener">Télécharger le catalogue PDF <span class="btn-arrow">→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<section class="section hairline">
+  <div class="container">
+    <div class="catalogue-toolbar" data-reveal>
+      <div class="catalogue-search">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.6"/><path d="M20 20l-3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <input type="text" id="catalogueSearch" placeholder="Rechercher un équipement...">
+      </div>
+      <div class="catalogue-filters">
+        <button class="filter-chip active" data-filter="all">Tout</button>
+      <button class="filter-chip" data-filter="bancaires">Équipements bancaires</button>
+      <button class="filter-chip" data-filter="securite-bancaire">Matériel bancaire</button>
+      <button class="filter-chip" data-filter="videosurveillance">Vidéosurveillance et contrôle d'accès</button>
+      <button class="filter-chip" data-filter="informatique">Infrastructures informatiques</button>
+      <button class="filter-chip" data-filter="reseaux">Réseaux et câblage</button>
+      <button class="filter-chip" data-filter="maintenance-sav">Maintenance et SAV</button>
+      </div>
+    </div>
+    <div class="grid-4" id="catalogueGrid" data-reveal>
+      <article class="product-card" data-cat="bancaires" data-search="compteuse de billets glory gfs-220 équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-compteuse-glory-220.jpg" alt="Compteuse de billets Glory GFS-220" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Compteuse de billets Glory GFS-220</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="compteuse de billets kisan newton iii équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-compteuse-kisan.jpg" alt="Compteuse de billets Kisan Newton III" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Compteuse de billets Kisan Newton III</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="distributeur automatique de billets équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-dab-2.jpg" alt="Distributeur automatique de billets" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Distributeur automatique de billets</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="compteuse de billets cassida équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-compteuse-cassida.jpg" alt="Compteuse de billets Cassida" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Compteuse de billets Cassida</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="compteuses de billets glory gfs-200 / gfs-220f équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-compteuse-glory-duo.jpg" alt="Compteuses de billets Glory GFS-200 / GFS-220F" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Compteuses de billets Glory GFS-200 / GFS-220F</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="compteuse de billets multi-devises équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-compteuse-2.jpg" alt="Compteuse de billets multi-devises" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Compteuse de billets multi-devises</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="compteuse de billets — autre modèle équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-compteuse-3.jpg" alt="Compteuse de billets — autre modèle" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Compteuse de billets — autre modèle</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="détecteur de faux billets uv équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-detecteur-uv.jpg" alt="Détecteur de faux billets UV" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Détecteur de faux billets UV</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="détecteur de faux billets portable équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-detecteur-2.jpg" alt="Détecteur de faux billets portable" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Détecteur de faux billets portable</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="scanner de traitement de chèques équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-scanner-cheques.jpg" alt="Scanner de traitement de chèques" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Scanner de traitement de chèques</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="terminal de traitement documentaire équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-horodateur-bio.jpg" alt="Terminal de traitement documentaire" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Terminal de traitement documentaire</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="gaufreuse manuelle pour documents sécurisés équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-gaufreuse-manuelle.jpg" alt="Gaufreuse manuelle pour documents sécurisés" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Gaufreuse manuelle pour documents sécurisés</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="bancaires" data-search="rouleaux de papier pour dab et imprimantes équipements bancaires">
+        <div class="thumb"><img src="assets/img/products/bancaires-consommables-rouleaux.jpg" alt="Rouleaux de papier pour DAB et imprimantes" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Équipements bancaires</span>
+          <h4>Rouleaux de papier pour DAB et imprimantes</h4>
+          <p><a href="solutions/bancaires.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="coffre-fort certifié matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-grand-coffre.jpg" alt="Coffre-fort certifié" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Coffre-fort certifié</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="coffre-fort haute sécurité matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-coffre-chubbsafes.jpg" alt="Coffre-fort haute sécurité" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Coffre-fort haute sécurité</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="coffre-fort à double porte matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-coffre-double-porte.jpg" alt="Coffre-fort à double porte" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Coffre-fort à double porte</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="coffre-fort ouvert matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-coffre-ouvert.jpg" alt="Coffre-fort ouvert" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Coffre-fort ouvert</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="armoire ignifuge pour documents matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-armoire-ignifuge-ouverte.jpg" alt="Armoire ignifuge pour documents" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Armoire ignifuge pour documents</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="armoire à clés sécurisée matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-armoire-cles.jpg" alt="Armoire à clés sécurisée" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Armoire à clés sécurisée</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="casiers de sécurité et clés matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-cles-coffre.jpg" alt="Casiers de sécurité et clés" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Casiers de sécurité et clés</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="armoire de sécurité matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-armoire.jpg" alt="Armoire de sécurité" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Armoire de sécurité</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="coffre en agence matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-cabinet.jpg" alt="Coffre en agence" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Coffre en agence</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="porte grillagée de sécurité matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-porte-grille.jpg" alt="Porte grillagée de sécurité" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Porte grillagée de sécurité</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="scellé de sécurité pour transport de fonds matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-scelle-clip.jpg" alt="Scellé de sécurité pour transport de fonds" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Scellé de sécurité pour transport de fonds</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="scellés de sacs de valeurs matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-scelles-sacs.jpg" alt="Scellés de sacs de valeurs" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Scellés de sacs de valeurs</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="securite-bancaire" data-search="digicode électronique de coffre matériel bancaire">
+        <div class="thumb"><img src="assets/img/products/securite-digicode.jpg" alt="Digicode électronique de coffre" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Matériel bancaire</span>
+          <h4>Digicode électronique de coffre</h4>
+          <p><a href="solutions/securite-bancaire.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="videosurveillance" data-search="tourniquet à cage complète vidéosurveillance et contrôle d'accès">
+        <div class="thumb"><img src="assets/img/products/acces-tourniquet-cage.jpg" alt="Tourniquet à cage complète" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Vidéosurveillance et contrôle d'accès</span>
+          <h4>Tourniquet à cage complète</h4>
+          <p><a href="solutions/videosurveillance.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="videosurveillance" data-search="tourniquet trépied vidéosurveillance et contrôle d'accès">
+        <div class="thumb"><img src="assets/img/products/acces-tourniquet-trepied.jpg" alt="Tourniquet trépied" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Vidéosurveillance et contrôle d'accès</span>
+          <h4>Tourniquet trépied</h4>
+          <p><a href="solutions/videosurveillance.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="videosurveillance" data-search="portillon vitré à reconnaissance faciale vidéosurveillance et contrôle d'accès">
+        <div class="thumb"><img src="assets/img/products/acces-portillon-vitre.jpg" alt="Portillon vitré à reconnaissance faciale" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Vidéosurveillance et contrôle d'accès</span>
+          <h4>Portillon vitré à reconnaissance faciale</h4>
+          <p><a href="solutions/videosurveillance.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="videosurveillance" data-search="barrière levante vidéosurveillance et contrôle d'accès">
+        <div class="thumb"><img src="assets/img/products/acces-barriere-levante.jpg" alt="Barrière levante" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Vidéosurveillance et contrôle d'accès</span>
+          <h4>Barrière levante</h4>
+          <p><a href="solutions/videosurveillance.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="videosurveillance" data-search="portail coulissant motorisé vidéosurveillance et contrôle d'accès">
+        <div class="thumb"><img src="assets/img/products/acces-portail-coulissant.jpg" alt="Portail coulissant motorisé" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Vidéosurveillance et contrôle d'accès</span>
+          <h4>Portail coulissant motorisé</h4>
+          <p><a href="solutions/videosurveillance.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="videosurveillance" data-search="scanner à rayons x pour bagages vidéosurveillance et contrôle d'accès">
+        <div class="thumb"><img src="assets/img/products/acces-scanner-rayons-x.jpg" alt="Scanner à rayons X pour bagages" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Vidéosurveillance et contrôle d'accès</span>
+          <h4>Scanner à rayons X pour bagages</h4>
+          <p><a href="solutions/videosurveillance.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="videosurveillance" data-search="tourniquet installé sur site vidéosurveillance et contrôle d'accès">
+        <div class="thumb"><img src="assets/img/products/acces-tourniquet-chantier.jpg" alt="Tourniquet installé sur site" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Vidéosurveillance et contrôle d'accès</span>
+          <h4>Tourniquet installé sur site</h4>
+          <p><a href="solutions/videosurveillance.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="informatique" data-search="poste de travail infrastructures informatiques">
+        <div class="thumb"><img src="assets/img/products/informatique-ordinateur.jpg" alt="Poste de travail" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Infrastructures informatiques</span>
+          <h4>Poste de travail</h4>
+          <p><a href="solutions/informatique.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="informatique" data-search="imprimante multifonction infrastructures informatiques">
+        <div class="thumb"><img src="assets/img/products/informatique-imprimante.jpg" alt="Imprimante multifonction" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Infrastructures informatiques</span>
+          <h4>Imprimante multifonction</h4>
+          <p><a href="solutions/informatique.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="informatique" data-search="traceur grand format infrastructures informatiques">
+        <div class="thumb"><img src="assets/img/products/informatique-traceur.jpg" alt="Traceur grand format" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Infrastructures informatiques</span>
+          <h4>Traceur grand format</h4>
+          <p><a href="solutions/informatique.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="informatique" data-search="périphériques informatiques infrastructures informatiques">
+        <div class="thumb"><img src="assets/img/products/informatique-peripheriques.jpg" alt="Périphériques informatiques" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Infrastructures informatiques</span>
+          <h4>Périphériques informatiques</h4>
+          <p><a href="solutions/informatique.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="informatique" data-search="consommables et cartouches d'encre infrastructures informatiques">
+        <div class="thumb"><img src="assets/img/products/informatique-consommables-encre.jpg" alt="Consommables et cartouches d'encre" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Infrastructures informatiques</span>
+          <h4>Consommables et cartouches d'encre</h4>
+          <p><a href="solutions/informatique.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="informatique" data-search="téléphone ip de bureau infrastructures informatiques">
+        <div class="thumb"><img src="assets/img/products/informatique-telephone-ip.jpg" alt="Téléphone IP de bureau" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Infrastructures informatiques</span>
+          <h4>Téléphone IP de bureau</h4>
+          <p><a href="solutions/informatique.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="informatique" data-search="système de visioconférence infrastructures informatiques">
+        <div class="thumb"><img src="assets/img/products/informatique-visioconference.jpg" alt="Système de visioconférence" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Infrastructures informatiques</span>
+          <h4>Système de visioconférence</h4>
+          <p><a href="solutions/informatique.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="reseaux" data-search="baie de brassage réseau réseaux et câblage">
+        <div class="thumb"><img src="assets/img/stock/solution-reseaux.jpg" alt="Baie de brassage réseau" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Réseaux et câblage</span>
+          <h4>Baie de brassage réseau</h4>
+          <p><a href="solutions/reseaux.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="maintenance-sav" data-search="intervention technique sur site maintenance et sav">
+        <div class="thumb"><img src="assets/img/catalogue/atm-technician.jpg" alt="Intervention technique sur site" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Maintenance et SAV</span>
+          <h4>Intervention technique sur site</h4>
+          <p><a href="solutions/maintenance-sav.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="maintenance-sav" data-search="trousse à outils technicien maintenance et sav">
+        <div class="thumb"><img src="assets/img/products/maintenance-trousse-outils.jpg" alt="Trousse à outils technicien" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Maintenance et SAV</span>
+          <h4>Trousse à outils technicien</h4>
+          <p><a href="solutions/maintenance-sav.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="maintenance-sav" data-search="chaussure de sécurité maintenance et sav">
+        <div class="thumb"><img src="assets/img/products/maintenance-chaussure-securite.jpg" alt="Chaussure de sécurité" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Maintenance et SAV</span>
+          <h4>Chaussure de sécurité</h4>
+          <p><a href="solutions/maintenance-sav.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="maintenance-sav" data-search="gants de protection maintenance et sav">
+        <div class="thumb"><img src="assets/img/products/maintenance-gants-protection.jpg" alt="Gants de protection" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Maintenance et SAV</span>
+          <h4>Gants de protection</h4>
+          <p><a href="solutions/maintenance-sav.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+      <article class="product-card" data-cat="maintenance-sav" data-search="lunettes de protection maintenance et sav">
+        <div class="thumb"><img src="assets/img/products/maintenance-lunettes-protection.jpg" alt="Lunettes de protection" loading="lazy"></div>
+        <div class="body">
+          <span class="cat">Maintenance et SAV</span>
+          <h4>Lunettes de protection</h4>
+          <p><a href="solutions/maintenance-sav.html" style="color:var(--navy);font-weight:600;">Voir la solution →</a></p>
+        </div>
+      </article>
+    </div>
+    <div class="catalogue-empty" id="catalogueEmpty">Aucun équipement ne correspond à votre recherche.</div>
+  </div>
+</section>
+<section class="final-cta" id="devis">
+  <div class="container final-cta-inner">
+    <div class="eyebrow on-dark" data-reveal>UN ÉQUIPEMENT VOUS INTÉRESSE ?</div>
+    <h2 data-reveal data-reveal-delay="1" style="margin-top:18px;">Demandez un devis personnalisé.</h2>
+    <div class="final-cta-actions" data-reveal data-reveal-delay="2">
+      <a href="contact.html#devis" class="btn btn-white">Demander un devis <span class="btn-arrow">→</span></a>
+      <a href="assets/CATALOGUE-COPLATEC.pdf" class="btn btn-on-navy" target="_blank" rel="noopener">Télécharger le catalogue PDF</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand"><span class="brand-logo-chip"><img class="brand-logo" src="assets/img/logo-nav.jpg" alt="COPLATEC SARL"></span></div>
+        <p>Partenaire de confiance des banques, entreprises et institutions camerounaises depuis 2006.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Solutions</h5>
+        <ul>
+          <li><a href="solutions/bancaires.html">Équipements bancaires</a></li>
+          <li><a href="solutions/securite-bancaire.html">Matériel bancaire</a></li>
+          <li><a href="solutions/videosurveillance.html">Vidéosurveillance</a></li>
+          <li><a href="solutions/informatique.html">Infrastructures informatiques</a></li>
+          <li><a href="solutions/reseaux.html">Réseaux et câblage</a></li>
+          <li><a href="solutions/maintenance-sav.html">Maintenance et SAV</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Entreprise</h5>
+        <ul>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="catalogue.html">Catalogue</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="secteurs.html">Secteurs</a></li>
+          <li><a href="actualites.html">Actualités</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><address>Rue Bébé Eyidi, Decage, Akwa — BP 574, Douala, Cameroun</address></li>
+          <li><a href="tel:+237699905266">+237 699 90 52 66</a></li>
+          <li><a href="tel:+237677779923">+237 677 77 99 23</a></li>
+          <li><a href="tel:+237621277685">+237 621 27 76 85</a></li>
+          <li><a href="mailto:coplatecsarl@yahoo.fr">coplatecsarl@yahoo.fr</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> COPLATEC SARL — RC/DLA/06/B/324</span>
+      <span><a href="credits.html">Crédits photos</a> · Prototype de conception — non contractuel</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/237699905266" target="_blank" rel="noopener" aria-label="Contacter COPLATEC sur WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.15c-.24.68-1.4 1.3-1.93 1.35-.5.06-1.03.28-3.42-.72-2.9-1.2-4.74-4.14-4.88-4.33-.14-.19-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.28.57-.35.76-.35h.55c.18 0 .42-.03.65.5.24.55.8 1.94.87 2.08.07.14.11.3.02.49-.09.19-.14.3-.28.46-.14.16-.29.36-.42.48-.14.14-.28.29-.12.56.16.28.72 1.19 1.55 1.93 1.06.95 1.96 1.24 2.24 1.38.28.14.44.12.6-.07.16-.2.68-.79.87-1.06.19-.28.37-.23.63-.14.26.09 1.64.77 1.92.91.28.14.47.21.54.33.07.12.07.68-.17 1.36Z"/></svg>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
